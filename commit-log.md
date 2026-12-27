@@ -4,6 +4,7 @@ Append-only log of automated activity. Most recent first.
 
 | # | Timestamp (UTC) | Message |
 |---|---|---|
+| 1251 | 2026-12-27T18:57:15Z | Background sweep #1251 |
 | 1250 | 2026-12-27T18:54:53Z | Auto-bump counter #1250 |
 | 1249 | 2026-12-27T18:53:02Z | Auto log #1249 |
 | 1248 | 2026-12-27T18:50:44Z | Regular update #1248 |
